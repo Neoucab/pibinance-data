@@ -1,10 +1,10 @@
 {
     "bcv_usd": 917.7751,
     "bcv_eur": 1007.39583851,
-    "binance_usdt": 1084.7998,
-    "updated_at": "2026-12-23T06:41:39.222419-04:00",
+    "binance_usdt": 1081.0756000000001,
+    "updated_at": "2026-12-23T12:03:30.843664-04:00",
     "bcv_usd_previous_value": 916.6477,
     "bcv_usd_previous_at": "2026-11-18",
-    "binance_usdt_ref_24h_value": 1083.1958,
-    "binance_usdt_ref_24h_at": "2026-12-22T05:24:47.693276-04:00"
+    "binance_usdt_ref_24h_value": 1083.1316,
+    "binance_usdt_ref_24h_at": "2026-12-22T12:15:14.861388-04:00"
 }
